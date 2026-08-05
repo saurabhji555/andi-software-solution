@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Calculator</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="topbar">Limited-time offer: Get your personalized loan quote in under 2 minutes. 
+            <a href="apply.html">Apply now →</a>
+        </div>
+        <header>
+            <a class="brand" href="index.html">
+                <b>C</b> Credi<span>Nova</span>
+            </a>
+            <button class="menu">☰</button>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="loans.html">Loans</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="navbtn" href="apply.html">Apply Now</a>
+</nav>
+</header>
+<main>
+    <section class="pagehero compact">
+        <small class="eyebrow">EMI CALCULATOR</small>
+        <h1>Know your numbers<br>
+            <em>before you borrow.</em>
+        </h1>
+        <p>Adjust the sliders to estimate your monthly payment, interest and repayment.</p>
+    </section>
+    <section class="calculator">
+        <div class="calc card">
+            <label>Loan amount 
+                <strong id="amountVal">₹5,00,000</strong>
+            </label>
+            <input id="amount" type="range" min="50000" max="5000000" step="10000" value="500000">
+            <div class="range">
+                <span>₹50K</span>
+                <span>₹50L</span>
+            </div>
+            <label>Interest rate <strong id="rateVal">11.00%</strong></label>
+            <input id="rate" type="range" min="6" max="24" step=".1" value="11">
+            <div class="range">
+                <span>6%</span>
+                <span>24%</span>
+            </div>
+            <label>Loan tenure <strong id="tenureVal">5 Years</strong></label>
+            <input id="tenure" type="range" min="1" max="30" value="5">
+            <div class="range">
+                <span>1 yr</span>
+                <span>30 yrs</span>
+            </div>
+        </div>
+        <div class="result card">
+            <small>ESTIMATED MONTHLY EMI</small>
+            <h2 id="emi">₹10,871</h2>
+            <hr>
+            <p>Total principal <b id="principal">₹5,00,000</b></p>
+            <p>Total interest <b id="interest">₹1,52,260</b></p>
+            <p>Total repayment <b id="total">₹6,52,260</b></p>
+            <a class="btn light full" href="apply.html">Apply with these numbers →</a>
+        </div>
+    </section>
+    <section class="section">
+        <div class="center">
+            <small class="eyebrow">HOW IT WORKS</small>
+            <h2>Simple math. Clear decisions.</h2>
+        </div>
+        <div class="three">
+            <article>
+                <b>01 — EMI</b>
+                <p>Your monthly installment combines principal and interest.</p>
+            </article>
+            <article>
+                <b>02 — Interest</b>
+                <p>Longer tenure can lower EMI but increase total interest.</p>
+            </article>
+            <article>
+                <b>03 — Compare</b>
+                <p>Change numbers until repayment fits your plan.</p>
+            </article>
+        </div>
+    </section>
+</main>
+<footer>
+    <div>
+        <a class="brand light" href="index.html">
+            <b>C</b> ANDi<span>Software Solution</span>
+        </a>
+        <p>Loans made simpler. Decisions made smarter.</p>
+    </div>
+    <div>
+        <h4>Products</h4>
+        <a href="loans.html">All Loans</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="apply.html">Apply Now</a>
+    </div>
+    <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Careers</a>
+    </div>
+    <div>
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+    </div>
+    <small>© 2026 ANDi Software Solution Services. Demo website.</small>
+</footer>
+<div id="toast"></div>
+<div class="chat">
+    <button onclick="toggleChat()">💬 <span>Chat with us</span></button>
+    <div id="chatbox">
+        <b>ANDi Software Solution Support <i onclick="toggleChat()">×</i></b>
+        <p>Hi! I'm Saurabh. How can I help?</p>
+        <button onclick="chat('Check eligibility')">Check eligibility</button>
+        <button onclick="chat('Choose a loan')">Choose a loan</button>
+        <input id="chatinput" placeholder="Type a message..." onkeydown="if(event.key==='Enter')sendChat()">
+    </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

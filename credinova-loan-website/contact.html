@@ -1,0 +1,136 @@
+<!doctype html>  
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Contact</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="topbar">Limited-time offer: Get your personalized loan quote in under 5 minutes. 
+            <a href="apply.html">Apply now →</a>
+        </div>
+        <header>
+            <a class="brand" href="index.html">
+                <b>C</b> ANDi<span>Software Solution</span>
+            </a>
+                <button class="menu">☰</button>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="loans.html">Loans</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="navbtn" href="apply.html">Apply Now</a>
+</nav>
+</header>
+<main>
+    <section class="pagehero compact">
+        <small class="eyebrow">WE'RE HERE TO HELP</small>
+        <h1>Let's talk about<br><em>your next move.</em></h1>
+        <p>Questions about loans, applications or repayment? Our team is ready to help.</p>
+    </section>
+    <section class="contact">
+        <div>
+            <div class="contactItem">☎<div>
+                <b>Call us</b>
+                <p>1800-123-4567</p>
+                <small>Mon–Sat, 8 AM–6 PM</small>
+            </div>
+        </div>
+        <div class="contactItem">✉<div>
+            <b>Email us</b>
+            <p>andisoftwaresolution@gmail.com</p>
+            <small>Usually replies within 1-2 business day</small>
+        </div>
+    </div>
+    <div class="contactItem">⌖<div>
+        <b>Visit us</b>
+        <p>ANDi Software Solution Office, Panipat,Haryana</p>
+        <small>Panipat,Haryana</small>
+    </div>
+</div>
+<div class="help">
+    <b>Need quick answers?</b>
+    <p>Browse common questions about eligibility, documents, rates and repayments.</p>
+</div>
+</div>
+<form class="card form" onsubmit="handleForm(event,'Thanks! Your message has been sent.')">
+    <h2>Send us a message</h2>
+    <p>Tell us what's on your mind.</p>
+    <div class="two">
+        <label>First name<input required></label>
+        <label>Last name<input required></label>
+    </div>
+    <label>Email<input type="email" required></label>
+    <label>Topic<select required>
+        <option value="">Select a topic</option>
+        <option>Loan enquiry</option>
+        <option>Existing application</option>
+        <option>Repayment question</option>
+    </select>
+</label>
+<label>Message<textarea rows="5" required></textarea></label>
+<button class="btn primary full">Send message →</button>
+</form>
+</section>
+<section class="section faq">
+    <div class="center">
+        <small class="eyebrow">FAQ</small>
+        <h2>Questions, answered.</h2>
+    </div>
+    <details>
+        <summary>How quickly can I get a loan decision?</summary>
+        <p>Eligibility checks can be completed quickly online. Final decisions depend on verification.</p>
+    </details>
+    <details>
+        <summary>What documents are usually required?</summary>
+        <p>Requirements vary by loan and applicant. Identity, address and income documents may be requested.</p>
+    </details>
+    <details>
+        <summary>Can I repay early?</summary>
+        <p>Early repayment rules depend on the loan product and agreement.</p>
+    </details>
+</section>
+</main>
+<footer>
+    <div>
+        <a class="brand light" href="index.html">
+            <b>C</b>ANDi<span>Software Solution</span>
+        </a>
+        <p>Loans made simpler. Decisions made smarter.</p>
+    </div>
+    <div>
+        <h4>Products</h4>
+        <a href="loans.html">All Loans</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="apply.html">Apply Now</a>
+    </div>
+    <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Careers</a>
+    </div>
+    <div>
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+    </div>
+    <small>© 2026 ANDi Software Solution Financial Services. Demo website.</small>
+</footer>
+<div id="toast"></div>
+<div class="chat">
+    <button onclick="toggleChat()">💬 <span>Chat with us</span></button>
+    <div id="chatbox">
+        <b>ANDi Software Solution Support <i onclick="toggleChat()">×</i></b>
+        <p>Hi! I'm Saurabh. How can I help?</p>
+        <button onclick="chat('Check eligibility')">Check eligibility</button>
+        <button onclick="chat('Choose a loan')">Choose a loan</button>
+        <input id="chatinput" placeholder="Type a message..." onkeydown="if(event.key==='Enter')sendChat()">
+    </div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

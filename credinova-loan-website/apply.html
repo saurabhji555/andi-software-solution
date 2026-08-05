@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Apply</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+        <div class="topbar">Limited-time offer: Get your personalized loan quote in under 5 minutes. 
+            <a href="apply.html">Apply now →</a>
+        </div>
+        <header>
+            <a class="brand" href="index.html">
+                <b>C</b> ANDi <span>Software Solution</span></a>
+                <button class="menu">☰</button>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="loans.html">Loans</a>
+    <a href="calculator.html">Calculator</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a class="navbtn" href="apply.html">Apply Now</a>
+</nav>
+</header>
+<main>
+    <section class="application">
+        <div>
+            <small class="eyebrow">SECURE APPLICATION</small>
+            <h1>Let's find the right<br><em>loan for you.</em></h1>
+            <p>It takes about 2 minutes. This is a frontend demo — don't enter real financial information.</p>
+            <div class="steps">✓ Basic details<br>② Loan preferences<br>③ Review</div>
+            <p>🔒 Secure experience</p>
+        </div>
+        <form class="card form" onsubmit="handleForm(event,'Application received! This demo submit real financial data.')">
+            <div class="progress"></div>
+            <h2>Basic details</h2>
+            <p>Tell us about yourself.</p>
+            <label>Full name<input required placeholder="Your full name"></label>
+            <label>Mobile number<input required type="tel" pattern="[0-9]{10}" placeholder="10-digit mobile number"></label>
+            <label>Email<input required type="email" placeholder="you@example.com"></label>
+            <label>Loan type<select required><option value="">Select loan type</option>
+                <option>Personal Loan</option>
+                <option>Home Loan</option>
+                <option>Business Loan</option>
+                <option>Education Loan</option>
+            </select>
+        </label>
+        <div class="two">
+            <label>Monthly income<input required type="number" placeholder="₹ 50,000"></label>
+            <label>Employment<select required>
+                <option value="">Select</option>
+                <option>Salaried</option>
+                <option>Self-employed</option>
+                <option>Business owner</option>
+            </select>
+        </label>
+    </div>
+    <label>Preferred loan amount<input required type="number" placeholder="₹ Enter amount"></label>
+    <button class="btn primary full">Check my eligibility →</button>
+    <small class="note">Demo only. Do not enter real financial information.</small>
+</form>
+</section>
+</main>
+<footer>
+    <div><a class="brand light" href="index.html">
+        <b>C</b> ANDi<span>Software Solution</span></a>
+        <p>Loans made simpler. Decisions made smarter.</p>
+    </div>
+    <div>
+        <h4>Products</h4>
+        <a href="loans.html">All Loans</a>
+        <a href="calculator.html">Calculator</a>
+        <a href="apply.html">Apply Now</a>
+    </div>
+    <div>
+        <h4>Company</h4>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="#">Careers</a>
+    </div>
+    <div>
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+    </div>
+    <small>© 2026 ANDi Software Solution Financial Services. Demo website.</small>
+</footer>
+<div id="toast"></div>
+<div class="chat"><button onclick="toggleChat()">💬 <span>Chat with us</span>
+</button>
+<div id="chatbox"><b>ANDi Software Solution Support <i onclick="toggleChat()">×</i></b>
+    <p>Hi! I'm Saurabh. How can I help?</p>
+    <button onclick="chat('Check eligibility')">Check eligibility</button>
+    <button onclick="chat('Choose a loan')">Choose a loan</button>
+    <input id="chatinput" placeholder="Type a message..." onkeydown="if(event.key==='Enter')sendChat()">
+</div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
