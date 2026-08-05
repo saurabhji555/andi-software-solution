@@ -13,4 +13,4 @@ Extra page:
 
 Features include mobile navigation, EMI calculator, sliders, chat support, newsletter, forms, FAQ, testimonials, responsive layouts, hover effects and professional fintech styling.
 
-Open index.html directly or use VS Code Live Server. This is a frontend demo; do not enter real financial information.
+Open index.html directly or use VS Code Live Server. This is a frontend demo not real financial information.
